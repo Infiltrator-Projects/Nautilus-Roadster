@@ -1,0 +1,57 @@
+{
+  "id": "900002003",
+  "repo": "Nautilus-Roadster",
+  "pack": "Nautilus-Roadster",
+  "series": 2003,
+  "brand": "Nautilus",
+  "mark": "NAUTILUS",
+  "title": "Nautilus Roadster",
+  "note": "Nautilus Roadster covers 1 configuration with in-game availability spanning 2002–2002. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Nautilus Roadster covers 1 configuration with in-game availability spanning 2002–2002. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 24,
+  "cylinders": 8,
+  "vehicles": {
+    "nautilus": {
+      "name": "Nautilus Roadster",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Nautilus Roadster\"",
+        "$DESCRIPTION_STR \"Captain Nemo's six-wheel roadster | Rover V8, ivory bodywork and elephant guards. Inspired by The League of Extraordinary Gentlemen (2003).\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 120",
+        "$MOVEMENT_POWER_KW 110",
+        "$MOVEMENT_EMPTY_WEIGHT 2.7",
+        "$RESOURCE_CAPACITY 4",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$AVAILABLE 2002 2002",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$COUNTRY_STR \"United Kingdom\"",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 1,
+      "speed": 120,
+      "siren": false,
+      "paint": [
+        0
+      ],
+      "gears": [
+        17.962,
+        46.427,
+        80.912,
+        120.0
+      ]
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "efe6cb",
+      "service": 0,
+      "seams": []
+    }
+  }
+}
