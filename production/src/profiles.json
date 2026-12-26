@@ -1,0 +1,33 @@
+{
+  "kind": "special",
+  "map": {
+    "nautilus": "naut"
+  },
+  "profiles": {
+    "naut": {
+      "side": [
+        97,
+        82,
+        45,
+        74,
+        56,
+        60,
+        68,
+        46,
+        78,
+        41,
+        118,
+        39,
+        174,
+        39,
+        198,
+        43,
+        199,
+        73
+      ],
+      "references": [
+        "https://imgur.com/gallery/nautilus-car-2003-custom-movie-car-AxxKFxi"
+      ]
+    }
+  }
+}

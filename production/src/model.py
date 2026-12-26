@@ -27,7 +27,7 @@ def lights(k,front):
     if fin:return (.674,.716) if front else (.646,.613)
     return (.606,.696 if '_fl_' in k else .669) if front else (.627,.765)
 def unit(v):return v/np.maximum(1.e-15,np.linalg.norm(v,axis=-1,keepdims=True))
-def construct(k,v,level):
+def base_shape(k,v,level):
     far=level!='main';obj='body';out=defaultdict(list)
     opened='cabriolet' in k or six
     sedan=fin and not opened and 'coupe' not in k
@@ -219,3 +219,7 @@ def construct(k,v,level):
             patch('tread',radial,S,lambda u,t:turns(u,1,.079-.174*t),lambda x:(x-[0,r,a])*[0,1,1],lambda u,t:(t,u/(2*pi)))
             patch('black',radial,S,lambda u,t:turns(u,t,-.095),[-d,0,0],lambda u,t:(.5+t*.48*cos(u),.5+t*.48*sin(u)))
     return out
+
+def construct(k, v, level):
+    from refit import refit
+    return refit(k, level, base_shape(k, v, level))
